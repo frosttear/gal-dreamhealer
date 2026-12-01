@@ -322,7 +322,11 @@ const sceneArt = [
   ['cgdoorplea', '女孩开口'],
   ['cgstation', '扬城火车站'],
   ['cgmirror', '镜子隔开追兵'],
-  ['cgchip', '合照夹层']
+  ['cgchip', '合照夹层'],
+  [null, '通关纪念 · 舒颜咖啡馆', 'promo-coffee'],
+  [null, '通关纪念 · 雨夜老小区', 'promo-case'],
+  [null, '通关纪念 · 阳光福利院', 'promo-orphanage'],
+  [null, '通关纪念 · 镜面病房', 'promo-mirrorward']
 ];
 
 function showCatalog() {
@@ -345,7 +349,8 @@ function showCatalog() {
         const figure = document.createElement('figure');
         figure.className = 'card';
         const caption = document.createElement('figcaption');
-        if (unlocked.has(key)) {
+        const available = key === null ? coverIndex === covers.length - 1 : unlocked.has(key);
+        if (available) {
           const img = document.createElement('img');
           img.src = portraitUrl(art);
           img.alt = title;
