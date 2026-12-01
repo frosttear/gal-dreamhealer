@@ -326,7 +326,11 @@ const sceneArt = [
   [null, '通关纪念 · 舒颜咖啡馆', 'promo-coffee'],
   [null, '通关纪念 · 雨夜老小区', 'promo-case'],
   [null, '通关纪念 · 阳光福利院', 'promo-orphanage'],
-  [null, '通关纪念 · 镜面病房', 'promo-mirrorward']
+  [null, '通关纪念 · 镜面病房', 'promo-mirrorward'],
+  [null, '通关纪念 · 咖啡馆圆桌', 'promo-coffee-v2'],
+  [null, '通关纪念 · 雨后巷口', 'promo-case-v2'],
+  [null, '通关纪念 · 福利院楼梯', 'promo-orphanage-v2'],
+  [null, '通关纪念 · 镜面病房走廊', 'promo-mirrorward-v2']
 ];
 
 function showCatalog() {
